@@ -4,13 +4,13 @@ Generador de informes de aseguramiento de calidad de software
 
 ## Sobre el proyecto
 
-SEACInforme es una aplicación de escritorio gratuita que permite crear y gestionar la estructura de informes para el aseguramiento de calidad del desarrollo de software.
+Seacinforme es una aplicación de escritorio gratuita que permite crear y gestionar la estructura de informes para el aseguramiento de calidad del desarrollo de software.
 
 ## Enlaces rápidos
 
 - Ayuda/Documentación/Guías: https://github.com/Giulianovfz/seacinforme/wiki
-- Incidentes de prueba:
-- Datos de pruebas:
+- Descargar Incidentes de prueba: [https://github.com/Giulianovfz/seacinforme/blob/main/indicentes%20de%20prueba.xlsx](https://github.com/Giulianovfz/seacinforme/raw/refs/heads/main/indicentes%20de%20prueba.xlsx)
+- Visualizar Datos de pruebas: https://github.com/Giulianovfz/seacinforme/blob/main/datos_de_prueba_seacinforme.md
 
 ## Características
 
@@ -38,7 +38,7 @@ SEACInforme es una aplicación de escritorio gratuita que permite crear y gestio
 
 ### Ubuntu (archivo .deb)
 
-Descarga el paquete `.deb` e instálalo con:
+Descarga el paquete `.deb` e instálalo con el centro de aplicaciones o software de Ubuntu, o desde una terminal ingresando el siguiente comando:
 
 ```bash
 ╔════════════════════════════════════════════════╗
