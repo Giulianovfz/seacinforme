@@ -1,4 +1,4 @@
-# SeacInforme
+# Seacinforme
 
 Generador de informes de aseguramiento de calidad de software
 
@@ -8,10 +8,17 @@ SEACInforme es una aplicación de escritorio gratuita que permite crear y gestio
 
 ## Características
 
-- Generación de informes de aseguramiento de calidad en formato **HTML**
-- Copia del código HTML al portapapeles para pegarlo directamente en un correo electrónico
-- Visualización del informe en el navegador web
-- Interfaz gráfica intuitiva con Tkinter
+- Generación de informes de calidad de software en HTML
+- Copia de código HTML al portapapeles para correos
+- Vista previa en navegador web
+- Interfaz gráfica con Tkinter
+- Selección de fecha con calendario desplegable
+- Color dinámico en el informe según el estado del requerimiento
+- Inserción de una o más figuras con enlace y pie
+- Importación de incidentes desde .xlsx usando plantilla exportable
+- Asistente de formato para descripción y consideraciones generales
+- Base de datos integrada para registro de responsables y solicitantes
+- Gestión de enlaces de planificación y evidencia
 
 ## Requisitos del sistema
 
@@ -38,7 +45,7 @@ Descarga el paquete `.deb` e instálalo con:
 ╔═════════════════════════════════════════════════════════════╗
 ║   1. Descarga el archivo comprimido (ZIP)                   ║
 ║   2. Extrae el contenido en una carpeta de tu elección      ║
-║   3. Ejecuta `SEACInforme.exe`                              ║
+║   3. Ejecuta `seacinforme.exe`                              ║
 ╚═════════════════════════════════════════════════════════════╝
 
 No se requiere instalación ni dependencias adicionales.
@@ -58,14 +65,16 @@ debes abrir una termial he ingresar el siguiente comando
 
 ## Uso
 ```
-╭────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
-│                                                                                                                │
-│ 1. Abre la aplicación y configura los datos del informe.                                                       │
-│ 2. Genera el informe en formato **HTML**.                                                                      │
-│ 3. **Copiar código**: Copia el código HTML al portapapeles para pegarlo directamente en un correo electrónico. │
-│ 4. **Visualizar**: Abre el informe en tu navegador web para previsualizarlo antes de enviarlo.                 │
-│                                                                                                                │
-╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                         │
+│ 1. Abre la aplicación y configura los datos del informe.                                │
+│ 2. Genera el informe en formato **HTML**.                                               │
+│ 3. **Copiar código**: Copia el código HTML al portapapeles para pegarlo directamente    │
+│    en un correo electrónico.                                                            │
+│ 4. **Visualizar**: Abre el informe en tu navegador web para previsualizarlo antes de    │
+│    enviarlo.                                                                            │
+│                                                                                         │
+╰─────────────────────────────────────────────────────────────────────────────────────────╯
 ```
  ## Estructura del proyecto
 
