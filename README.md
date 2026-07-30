@@ -34,40 +34,6 @@ Seacinforme es una aplicación de escritorio gratuita que permite crear y gestio
 ### Windows
 - Windows 11 o superior
 
-## Instalación
-
-### Ubuntu (archivo .deb)
-
-Descarga el paquete `.deb` e instálalo con el centro de aplicaciones o software de Ubuntu, o desde una terminal ingresando el siguiente comando:
-
-```bash
-╔════════════════════════════════════════════════╗
-║    sudo dpkg -i seacinforme-0.1.0_amd64.deb    ║
-╚════════════════════════════════════════════════╝
-```
-
-### Windows (portable)
-```
-╔═════════════════════════════════════════════════════════════╗
-║   1. Descarga el archivo comprimido (ZIP)                   ║
-║   2. Extrae el contenido en una carpeta de tu elección      ║
-║   3. Ejecuta `seacinforme.exe`                              ║
-╚═════════════════════════════════════════════════════════════╝
-
-No se requiere instalación ni dependencias adicionales.
-```
-
-## Desinstalación
-
-## Ubuntu
-Si en centro de aplicaciones no visualizar la aplicación para desintalar,
-debes abrir una termial he ingresar el siguiente comando
-
-```bash
-╔════════════════════════════════════════════════╗
-║    sudo dpkg -r seacinforme                    ║
-╚════════════════════════════════════════════════╝
-```
 
 ## Uso
 ```
