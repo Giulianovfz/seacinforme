@@ -151,4 +151,4 @@ Este proyecto utiliza las siguientes bibliotecas de terceros. Consulta `ATTRIBUT
 
 ---
 
-SEACInforme 0.1.0 — Copyright (c) 2026 Giuliano Viacava Fernández
+Seacinforme 0.1.0 — Copyright (c) 2026 Giuliano Viacava Fernández
