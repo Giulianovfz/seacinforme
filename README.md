@@ -2,6 +2,17 @@
 
 Generador de informes de aseguramiento de calidad de software.
 
+## Sobre el proyecto
+
+Seacinforme es una aplicación de escritorio gratuita que permite crear y gestionar la estructura de informes para el aseguramiento de calidad del desarrollo de software.
+## Enlaces rápidos
+
+- Ayuda/Documentación/Guías: https://github.com/Giulianovfz/seacinforme/wiki
+- Descargar Incidentes de prueba: [https://github.com/Giulianovfz/seacinforme/blob/main/indicentes%20de%20prueba.xlsx](https://github.com/Giulianovfz/seacinforme/raw/refs/heads/main/indicentes%20de%20prueba.xlsx)
+- Visualizar Datos de pruebas: https://github.com/Giulianovfz/seacinforme/blob/main/datos_de_prueba_seacinforme.md
+
+## Imagenes del informe y el programa Seacinforme
+
 Imagen del informe generado por el programa en HTML.
 
 ![Informe de calidad](images/informe_de_calidad.png)
@@ -46,16 +57,6 @@ Imagen de la sección generar informe.
 
 ![Seacinforme Generar informe](images/generar%20informe/seccion_generar.png)
 
-
-## Sobre el proyecto
-
-Seacinforme es una aplicación de escritorio gratuita que permite crear y gestionar la estructura de informes para el aseguramiento de calidad del desarrollo de software.
-
-## Enlaces rápidos
-
-- Ayuda/Documentación/Guías: https://github.com/Giulianovfz/seacinforme/wiki
-- Descargar Incidentes de prueba: [https://github.com/Giulianovfz/seacinforme/blob/main/indicentes%20de%20prueba.xlsx](https://github.com/Giulianovfz/seacinforme/raw/refs/heads/main/indicentes%20de%20prueba.xlsx)
-- Visualizar Datos de pruebas: https://github.com/Giulianovfz/seacinforme/blob/main/datos_de_prueba_seacinforme.md
 
 ## Características
 
