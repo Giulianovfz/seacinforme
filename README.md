@@ -5,6 +5,7 @@ Generador de informes de aseguramiento de calidad de software.
 ## Sobre el proyecto
 
 Seacinforme es una aplicación de escritorio gratuita que permite crear y gestionar la estructura de informes para el aseguramiento de calidad del desarrollo de software.
+
 ## Enlaces rápidos
 
 - Ayuda/Documentación/Guías: https://github.com/Giulianovfz/seacinforme/wiki
@@ -15,7 +16,7 @@ Seacinforme es una aplicación de escritorio gratuita que permite crear y gestio
 
 Imagen del informe generado por el programa en HTML.
 
-![Informe de calidad](images/informe_de_calidad.png)
+![Informe de calidad](images/informe_de_calidad_completo.png)
 
 Imagen de inicio del programa Seacinforme.
 
