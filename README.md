@@ -1,6 +1,51 @@
 # Seacinforme
 
-Generador de informes de aseguramiento de calidad de software
+Generador de informes de aseguramiento de calidad de software.
+
+Imagen del informe generado por el programa en HTML.
+
+![Informe de calidad](seacinforme.wiki/images/informe_de_calidad.png)
+
+Imagen de inicio del programa Seacinforme.
+
+![Seacinforme Inicio](seacinforme.wiki/images/seacinforme_inicio.png)
+
+Imagen de la sección encabezado.
+
+![Seacinforme Encabezado](seacinforme.wiki/images/encabezado/seccion_encabezado.png)
+
+Imagen de la sección descripción requerimiento.
+
+![Seacinforme Descripción requerimiento](seacinforme.wiki/images/descripcion%20requerimiento/seccion_descripcion.png)
+
+Imagen de la sección figura.
+
+![Seacinforme Figura](seacinforme.wiki/images/figura/seccion_figura.png)
+
+Imagen de la sección incidentes.
+
+![Seacinforme Incidentes](seacinforme.wiki/images/incidentes/seccion_incidentes.png)
+
+Imagen de la sección consideraciones generales.
+
+![Seacinforme Consideraciones generales](seacinforme.wiki/images/consideraciones%20generales/seccion_consideraciones.png)
+
+Imagen de la sección responsables.
+
+![Seacinforme Responsables](seacinforme.wiki/images/responsables/seccion_responsables.png)
+
+Imagen de la sección solicitantes.
+
+![Seacinforme Solicitantes](seacinforme.wiki/images/solicitantes/seccion_solicitantes.png)
+
+Imagen de la sección planificación y evidencia.
+
+![Seacinforme Planificación y evidencia](seacinforme.wiki/images/planificacion%20y%20evidencia/seccion_planificacion_evidencia.png)
+
+Imagen de la sección generar informe.
+
+![Seacinforme Generar informe](seacinforme.wiki/images/generar%20informe/seccion_generar.png)
+
 
 ## Sobre el proyecto
 
