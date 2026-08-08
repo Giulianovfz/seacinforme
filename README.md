@@ -4,47 +4,47 @@ Generador de informes de aseguramiento de calidad de software.
 
 Imagen del informe generado por el programa en HTML.
 
-![Informe de calidad](seacinforme.wiki/images/informe_de_calidad.png)
+![Informe de calidad](images/informe_de_calidad.png)
 
 Imagen de inicio del programa Seacinforme.
 
-![Seacinforme Inicio](seacinforme.wiki/images/seacinforme_inicio.png)
+![Seacinforme Inicio](images/seacinforme_inicio.png)
 
 Imagen de la sección encabezado.
 
-![Seacinforme Encabezado](seacinforme.wiki/images/encabezado/seccion_encabezado.png)
+![Seacinforme Encabezado](images/encabezado/seccion_encabezado.png)
 
 Imagen de la sección descripción requerimiento.
 
-![Seacinforme Descripción requerimiento](seacinforme.wiki/images/descripcion%20requerimiento/seccion_descripcion.png)
+![Seacinforme Descripción requerimiento](images/descripcion%20requerimiento/seccion_descripcion.png)
 
 Imagen de la sección figura.
 
-![Seacinforme Figura](seacinforme.wiki/images/figura/seccion_figura.png)
+![Seacinforme Figura](images/figura/seccion_figura.png)
 
 Imagen de la sección incidentes.
 
-![Seacinforme Incidentes](seacinforme.wiki/images/incidentes/seccion_incidentes.png)
+![Seacinforme Incidentes](images/incidentes/seccion_incidentes.png)
 
 Imagen de la sección consideraciones generales.
 
-![Seacinforme Consideraciones generales](seacinforme.wiki/images/consideraciones%20generales/seccion_consideraciones.png)
+![Seacinforme Consideraciones generales](images/consideraciones%20generales/seccion_consideraciones.png)
 
 Imagen de la sección responsables.
 
-![Seacinforme Responsables](seacinforme.wiki/images/responsables/seccion_responsables.png)
+![Seacinforme Responsables](images/responsables/seccion_responsables.png)
 
 Imagen de la sección solicitantes.
 
-![Seacinforme Solicitantes](seacinforme.wiki/images/solicitantes/seccion_solicitantes.png)
+![Seacinforme Solicitantes](images/solicitantes/seccion_solicitantes.png)
 
 Imagen de la sección planificación y evidencia.
 
-![Seacinforme Planificación y evidencia](seacinforme.wiki/images/planificacion%20y%20evidencia/seccion_planificacion_evidencia.png)
+![Seacinforme Planificación y evidencia](images/planificacion%20y%20evidencia/seccion_planificacion_evidencia.png)
 
 Imagen de la sección generar informe.
 
-![Seacinforme Generar informe](seacinforme.wiki/images/generar%20informe/seccion_generar.png)
+![Seacinforme Generar informe](images/generar%20informe/seccion_generar.png)
 
 
 ## Sobre el proyecto
