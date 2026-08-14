@@ -67,16 +67,23 @@ Las consideraciones presentan el mismo comportamiento que la descripción del re
 
 # Responsables
 Giuliano Viacava
+
 Nicanor Parra
+
 Pablo Neruda
+
 Víctor Jara
 
 
 # Solicitantes
 Baldomero Lillo
+
 Gabriela Mistral
+
 Gladys Marín
+
 Isabel Allende
+
 Violeta Parra
 
 
