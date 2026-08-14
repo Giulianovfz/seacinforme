@@ -24,39 +24,39 @@ Imagen de inicio del programa Seacinforme.
 
 Imagen de la sección encabezado.
 
-![Seacinforme Encabezado](images/encabezado/seccion_encabezado.png)
+![Seacinforme Encabezado](images/seccion_encabezado.png)
 
 Imagen de la sección descripción requerimiento.
 
-![Seacinforme Descripción requerimiento](images/descripcion%20requerimiento/seccion_descripcion.png)
+![Seacinforme Descripción requerimiento](images/seccion_descripcion.png)
 
 Imagen de la sección figura.
 
-![Seacinforme Figura](images/figura/seccion_figura.png)
+![Seacinforme Figura](images/seccion_figura.png)
 
 Imagen de la sección incidentes.
 
-![Seacinforme Incidentes](images/incidentes/seccion_incidentes.png)
+![Seacinforme Incidentes](images/seccion_incidentes.png)
 
 Imagen de la sección consideraciones generales.
 
-![Seacinforme Consideraciones generales](images/consideraciones%20generales/seccion_consideraciones.png)
+![Seacinforme Consideraciones generales](images/seccion_consideraciones.png)
 
 Imagen de la sección responsables.
 
-![Seacinforme Responsables](images/responsables/seccion_responsables.png)
+![Seacinforme Responsables](images/seccion_responsables.png)
 
 Imagen de la sección solicitantes.
 
-![Seacinforme Solicitantes](images/solicitantes/seccion_solicitantes.png)
+![Seacinforme Solicitantes](images/seccion_solicitantes.png)
 
 Imagen de la sección planificación y evidencia.
 
-![Seacinforme Planificación y evidencia](images/planificacion%20y%20evidencia/seccion_planificacion_evidencia.png)
+![Seacinforme Planificación y evidencia](images/seccion_planificacion_evidencia.png)
 
 Imagen de la sección generar informe.
 
-![Seacinforme Generar informe](images/generar%20informe/seccion_generar.png)
+![Seacinforme Generar informe](images/seccion_generar.png)
 
 
 ## Características
