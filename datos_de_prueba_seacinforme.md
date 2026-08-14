@@ -28,6 +28,7 @@ Se solicita realizar un informe en lenguaje de marcado (HTML), el cual será env
     - Siempre el nivel es un signo "-" más un espacio
 - El primer nivel no debe contener sangría
 
+
 # Figura
 
 ## Enlace de la figura
@@ -65,11 +66,19 @@ Las consideraciones presentan el mismo comportamiento que la descripción del re
 
 
 # Responsables
-Agregar un responsable
+Giuliano Viacava
+Nicanor Parra
+Pablo Neruda
+Víctor Jara
 
 
 # Solicitantes
-Agregar un solicitante
+Baldomero Lillo
+Gabriela Mistral
+Gladys Marín
+Isabel Allende
+Violeta Parra
+
 
 # Planificación y evidencia
 
