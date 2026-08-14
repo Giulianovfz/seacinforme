@@ -2,6 +2,7 @@
 
 ## ID del requerimiento
 SEACINFORME-WINDOWS-001
+
 SEACINFORME-UBUNTU-001
 
 ## Nombre del requerimiento
@@ -16,6 +17,7 @@ selecciona una fecha
 ## Estado del requerimiento
 selecciona un estado
 
+<br>
 
 # Descripción del requerimiento
 Se solicita realizar un informe en lenguaje de marcado (HTML), el cual será enviado por correo electrónico; contiene el proceso realizado para llevar a cabo el requerimiento solicitado, detallando resultados, incidentes, consideraciones, responsables, solicitantes, planificación y evidencia. Puedes ingresar listas con enlaces si es necesario, como se muestra a continuación:
@@ -28,6 +30,7 @@ Se solicita realizar un informe en lenguaje de marcado (HTML), el cual será env
     - Siempre el nivel es un signo "-" más un espacio
 - El primer nivel no debe contener sangría
 
+<br>
 
 # Figura
 
@@ -49,10 +52,12 @@ https://www.canva.com/design/DAFKU1KJvRg/screen
 ## Ingresa el pie de la figura
 Figura 3. Casos de pruebas en ambiente productivo
 
+<br>
 
 # Incidentes
 Se encuentran en el documento "incidentes de prueba.xlsx"
 
+<br>
 
 # Consideraciones
 Las consideraciones presentan el mismo comportamiento que la descripción del requerimiento, por tanto, el usuario podrá determinar si es necesario ingresar un párrafo y luego una lista o solo una lista.
@@ -64,6 +69,7 @@ Las consideraciones presentan el mismo comportamiento que la descripción del re
 - Responsables y solicitantes incorporan una base de datos, por tanto, nombres ingresados permanecen registrados
 - En Planificación y evidencia puedes ingresar cualquier tipo de enlace
 
+<br>
 
 # Responsables
 Giuliano Viacava
@@ -74,6 +80,7 @@ Pablo Neruda
 
 Víctor Jara
 
+<br>
 
 # Solicitantes
 Baldomero Lillo
@@ -86,6 +93,7 @@ Isabel Allende
 
 Violeta Parra
 
+<br>
 
 # Planificación y evidencia
 
