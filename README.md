@@ -14,9 +14,15 @@ Seacinforme es una aplicación de escritorio gratuita que permite crear y gestio
 
 ## Imagenes del informe y el programa Seacinforme
 
-Imagen del informe generado por el programa en HTML.
+Ejemplos de imagenes del informe generado por el programa en HTML.
 
-![Informe de calidad](images/informe_de_calidad_completo.png)
+Ejemplo 1
+
+![Informe de calidad versión 1](images/informe_de_calidad_completo_v1.png)
+
+Ejemplo 2
+
+![Informe de calidad versión 2](images/informe_de_calidad_completo_v2.png)
 
 Imagen de inicio del programa Seacinforme.
 
