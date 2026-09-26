@@ -12,6 +12,11 @@ Seacinforme es una aplicación de escritorio gratuita que permite crear y gestio
 - Descargar Incidentes de prueba: [https://github.com/Giulianovfz/seacinforme/blob/main/indicentes%20de%20prueba.xlsx](https://github.com/Giulianovfz/seacinforme/raw/refs/heads/main/indicentes%20de%20prueba.xlsx)
 - Visualizar Datos de pruebas: https://github.com/Giulianovfz/seacinforme/blob/main/datos_de_prueba_seacinforme.md
 
+## Videos de youtube fundamentación, explicación y creación de un informe con seacinforme
+
+[![Crear informes de calidad con seacinforme](/images/crear_informe_con_seacinforme.jpg)](https://www.youtube.com/watch?v=xcP8mgoRm9c)
+
+
 ## Imagenes del informe y el programa Seacinforme
 
 Ejemplos de imagenes del informe generado por el programa en HTML.
@@ -67,17 +72,27 @@ Imagen de la sección generar informe.
 
 ## Características
 
-- Generación de informes de calidad de software en HTML
-- Copia de código HTML al portapapeles para correos
-- Vista previa en navegador web
-- Interfaz gráfica con Tkinter
-- Selección de fecha con calendario desplegable
-- Color dinámico en el informe según el estado del requerimiento
-- Inserción de una o más figuras con enlace y pie
-- Importación de incidentes desde .xlsx usando plantilla exportable
-- Asistente de formato para descripción y consideraciones generales
-- Base de datos integrada para registro de responsables y solicitantes
-- Gestión de enlaces de planificación y evidencia
+1. Seacinforme
+   1. Sobre el proyecto
+   2. Enlaces rápidos
+   3. Videos de youtube fundamentación, explicación y creación de un informe con seacinforme
+   4. Imagenes del informe y el programa Seacinforme
+   5. Características
+   6. Requisitos del sistema
+      1. Ubuntu Linux
+      2. Windows
+   7. Uso
+   8. Estructura del proyecto
+      1. Estructura Windows
+      2. Estructura Ubuntu
+   9. Licencia
+   10. Atribuciones
+       1. Bibliotecas principales
+       2. Dependencias de empaquetado y construcción
+       3. Dependencias de manejo de datos y documentos
+       4. Dependencias de plataforma
+       5. Componentes de tkinterweb
+   11. Contacto
 
 ## Requisitos del sistema
 
