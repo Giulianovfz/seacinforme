@@ -105,68 +105,68 @@ Imagen de la sección generar informe.
 
 ## Uso
 ```
-╭─────────────────────────────────────────────────────────────────────────────────────────╮
-│                                                                                         │
-│ 1. Abre la aplicación y configura los datos del informe.                                │
-│ 2. Genera el informe en formato **HTML**.                                               │
-│ 3. **Copiar código**: Copia el código HTML al portapapeles para pegarlo directamente    │
-│    en un correo electrónico.                                                            │
-│ 4. **Visualizar**: Abre el informe en tu navegador web para previsualizarlo antes de    │
-│    enviarlo.                                                                            │
-│                                                                                         │
-╰─────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                        │
+│ 1. Abre la aplicación y configura los datos del informe.                               │
+│ 2. Genera el informe en formato **HTML**.                                              │
+│ 3. **Copiar código**: Copia el código HTML al portapapeles para pegarlo directamente   │
+│    en un correo electrónico.                                                           │
+│ 4. **Visualizar**: Abre el informe en tu navegador web para previsualizarlo antes de   │
+│    enviarlo.                                                                           │
+│                                                                                        │
+╰────────────────────────────────────────────────────────────────────────────────────────╯
 ```
  ## Estructura del proyecto
 
 ### Estructura Windows
 ```
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                              ┃
-┃    seacinforme-0.1.0/        ┃
-┃    ├── README.md             ┃
-┃    ├── LICENSE               ┃
-┃    ├── LICENSE.es            ┃
-┃    ├── ATTRIBUTIONS.md       ┃
-┃    ├── ATTRIBUTIONS.es.md    ┃
-┃    ├── seacinforme.exe       ┃
-┃                              ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                           ┃
+┃  seacinforme-0.1.1/       ┃
+┃  ├── README.md            ┃
+┃  ├── LICENSE              ┃
+┃  ├── LICENSE.es           ┃
+┃  ├── ATTRIBUTIONS.md      ┃
+┃  ├── ATTRIBUTIONS.es.md   ┃
+┃  ├── seacinforme.exe      ┃
+┃                           ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 ```
 
 ### Estructura Ubuntu
 ```
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                   ┃
-┃    seacinforme-0.1.0/                             ┃
-┃    ├── DEBIAN/                                    ┃
-┃    │   ├── control                                ┃
-┃    │   ├── postinst                               ┃
-┃    │   ├── postrm                                 ┃
-┃    │   └── prerm                                  ┃
-┃    └── usr/                                       ┃
-┃        ├── bin/                                   ┃
-┃        │   └── seacinforme-0.1.0                  ┃
-┃        └── share/                                 ┃
-┃            ├── applications/                      ┃
-┃            │   └── seacinforme.desktop            ┃
-┃            ├── doc/                               ┃
-┃            │   └── seacinforme/                   ┃
-┃            │       ├── ATTRIBUTIONS.es.md         ┃
-┃            │       ├── ATTRIBUTIONS.md            ┃
-┃            │       └── README.md                  ┃
-┃            ├── icons/                             ┃
-┃            │   └── hicolor/                       ┃
-┃            │       └── scalable/                  ┃
-┃            │           └── apps/                  ┃
-┃            │               └── seacinforme.svg    ┃    
-┃            ├── licenses/                          ┃
-┃            │   └── seacinforme/                   ┃
-┃            │       ├── LICENSE                    ┃
-┃            │       └── LICENSE.es                 ┃
-┃            └── metainfo/                          ┃
-┃                └── seacinforme.app.data.xml       ┃
-┃                                                   ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                                ┃
+┃  seacinforme-0.1.1/                            ┃
+┃  ├── DEBIAN/                                   ┃
+┃  │   ├── control                               ┃
+┃  │   ├── postinst                              ┃
+┃  │   ├── postrm                                ┃
+┃  │   └── prerm                                 ┃
+┃  └── usr/                                      ┃
+┃      ├── bin/                                  ┃
+┃      │   └── seacinforme-0.1.1                 ┃
+┃      └── share/                                ┃
+┃          ├── applications/                     ┃
+┃          │   └── seacinforme.desktop           ┃
+┃          ├── doc/                              ┃
+┃          │   └── seacinforme/                  ┃
+┃          │       ├── ATTRIBUTIONS.es.md        ┃
+┃          │       ├── ATTRIBUTIONS.md           ┃
+┃          │       └── README.md                 ┃
+┃          ├── icons/                            ┃
+┃          │   └── hicolor/                      ┃
+┃          │       └── scalable/                 ┃
+┃          │           └── apps/                 ┃
+┃          │               └── seacinforme.svg   ┃    
+┃          ├── licenses/                         ┃
+┃          │   └── seacinforme/                  ┃
+┃          │       ├── LICENSE                   ┃
+┃          │       └── LICENSE.es                ┃
+┃          └── metainfo/                         ┃
+┃              └── seacinforme.app.data.xml      ┃
+┃                                                ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 ```
 
 ## Licencia
@@ -219,4 +219,4 @@ Este proyecto utiliza las siguientes bibliotecas de terceros. Consulta `ATTRIBUT
 
 ---
 
-Seacinforme 0.1.0 — Copyright (c) 2026 Giuliano Viacava Fernández
+seacinforme-0.1.1 — Copyright (c) 2026 Giuliano Viacava Fernández
