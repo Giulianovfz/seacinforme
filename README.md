@@ -15,7 +15,7 @@ Seacinforme es una aplicación de escritorio gratuita que permite crear y gestio
 
 ## Videos de youtube fundamentación, explicación y creación de un informe con seacinforme
 
-[![Crear informes de calidad con seacinforme](/images/crear_informe_con_seacinforme.jpg)](https://www.youtube.com/watch?v=xcP8mgoRm9c)
+[![Crear informes de calidad con seacinforme](images/v0.2.0/crear_informe_con_seacinforme.jpg)](https://www.youtube.com/watch?v=xcP8mgoRm9c)
 
 
 ## Imagenes del informe y el programa Seacinforme
@@ -24,51 +24,51 @@ Ejemplos de imagenes del informe generado por el programa en HTML.
 
 Ejemplo 1
 
-![Informe de calidad versión 1](images/informe_de_calidad_completo_v1.png)
+![Informe de calidad versión 1](images/v0.2.0/informe_de_calidad_completo_v1.png)
 
 Ejemplo 2
 
-![Informe de calidad versión 2](images/informe_de_calidad_completo_v2.png)
+![Informe de calidad versión 2](images/v0.2.0/informe_de_calidad_completo_v2.png)
 
 Imagen de inicio del programa Seacinforme.
 
-![Seacinforme Inicio](images/seacinforme_inicio.png)
+![Seacinforme Inicio](images/v0.2.0/seacinforme_inicio.png)
 
 Imagen de la sección encabezado.
 
-![Seacinforme Encabezado](images/seccion_encabezado.png)
+![Seacinforme Encabezado](images/v0.2.0/seccion_encabezado.png)
 
 Imagen de la sección descripción requerimiento.
 
-![Seacinforme Descripción requerimiento](images/seccion_descripcion.png)
+![Seacinforme Descripción requerimiento](images/v0.2.0/seccion_descripcion.png)
 
 Imagen de la sección figura.
 
-![Seacinforme Figura](images/seccion_figura.png)
+![Seacinforme Figura](images/v0.2.0/seccion_figura.png)
 
 Imagen de la sección incidentes.
 
-![Seacinforme Incidentes](images/seccion_incidentes.png)
+![Seacinforme Incidentes](images/v0.2.0/seccion_incidentes.png)
 
 Imagen de la sección consideraciones generales.
 
-![Seacinforme Consideraciones generales](images/seccion_consideraciones.png)
+![Seacinforme Consideraciones generales](images/v0.2.0/seccion_consideraciones.png)
 
 Imagen de la sección responsables.
 
-![Seacinforme Responsables](images/seccion_responsables.png)
+![Seacinforme Responsables](images/v0.2.0/seccion_responsables.png)
 
 Imagen de la sección solicitantes.
 
-![Seacinforme Solicitantes](images/seccion_solicitantes.png)
+![Seacinforme Solicitantes](images/v0.2.0/seccion_solicitantes.png)
 
 Imagen de la sección planificación y evidencia.
 
-![Seacinforme Planificación y evidencia](images/seccion_planificacion_evidencia.png)
+![Seacinforme Planificación y evidencia](images/v0.2.0/seccion_planificacion_evidencia.png)
 
 Imagen de la sección generar informe.
 
-![Seacinforme Generar informe](images/seccion_generar.png)
+![Seacinforme Generar informe](images/v0.2.0/seccion_generar.png)
 
 
 ## Características
@@ -123,7 +123,7 @@ Imagen de la sección generar informe.
 ```
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃                           ┃
-┃  seacinforme-0.1.1/       ┃
+┃  seacinforme-0.2.0/       ┃
 ┃  ├── README.md            ┃
 ┃  ├── LICENSE              ┃
 ┃  ├── LICENSE.es           ┃
@@ -138,7 +138,7 @@ Imagen de la sección generar informe.
 ```
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃                                                ┃
-┃  seacinforme-0.1.1/                            ┃
+┃  seacinforme-0.2.0/                            ┃
 ┃  ├── DEBIAN/                                   ┃
 ┃  │   ├── control                               ┃
 ┃  │   ├── postinst                              ┃
@@ -146,7 +146,7 @@ Imagen de la sección generar informe.
 ┃  │   └── prerm                                 ┃
 ┃  └── usr/                                      ┃
 ┃      ├── bin/                                  ┃
-┃      │   └── seacinforme-0.1.1                 ┃
+┃      │   └── seacinforme-0.2.0                 ┃
 ┃      └── share/                                ┃
 ┃          ├── applications/                     ┃
 ┃          │   └── seacinforme.desktop           ┃
@@ -220,4 +220,4 @@ Este proyecto utiliza las siguientes bibliotecas de terceros. Consulta `ATTRIBUT
 
 ---
 
-seacinforme-0.1.1 — Copyright (c) 2026 Giuliano Viacava Fernández
+seacinforme-0.2.0 — Copyright (c) 2026 Giuliano Viacava Fernández

@@ -3,7 +3,7 @@
 ## ID del requerimiento
 SEACINFORME-WINDOWS-001
 
-SEACINFORME-UBUNTU-001
+SEACINFORME-configuración-UBUNTU-001
 
 ## Nombre del requerimiento
 Crear un informe de la ejecución de un requerimiento, con estructura HTML para enviar por correo electrónico
