@@ -11,7 +11,7 @@ Seacinforme es una aplicación de escritorio gratuita que permite crear y gestio
 - Ayuda/Documentación/Guías: https://github.com/Giulianovfz/seacinforme/wiki
 - Descargar Incidentes de prueba: [https://github.com/Giulianovfz/seacinforme/blob/main/indicentes%20de%20prueba.xlsx](https://github.com/Giulianovfz/seacinforme/raw/refs/heads/main/indicentes%20de%20prueba.xlsx)
 - Visualizar Datos de pruebas: https://github.com/Giulianovfz/seacinforme/blob/main/datos_de_prueba_seacinforme.md
-- Descargar configuraciones de informes: [https://github.com/Giulianovfz/seacinforme/blob/main/configuraciones-de-informes](https://github.com/Giulianovfz/seacinforme/raw/refs/heads/main/configuraciones-de-informes)
+- Descargar configuraciones de informes: [https://github.com/Giulianovfz/seacinforme/tree/main/configurarciones-de-informes](https://github.com/Giulianovfz/seacinforme/tree/main/configurarciones-de-informes)
 
 ## Videos de youtube fundamentación, explicación y creación de un informe con seacinforme
 
