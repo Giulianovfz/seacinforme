@@ -1,0 +1,47 @@
+{
+    "colores_informe": {
+        "bg_informe": "#F4D9DD",
+        "bg_titulo_div": "#9B1B30",
+        "fg_titulo_div": "#ffffff",
+        "bg_div_seccion": "#ffffff",
+        "fg_subtitulo_div": "#701426",
+        "fg_vineta": "#E63950",
+        "fg_texto": "#40141B",
+        "fg_progreso": "#000000",
+        "bg_progreso": "#FD7E14",
+        "fg_rechazado": "#F2F2F2",
+        "bg_rechazado": "#be0000",
+        "fg_aprobado": "#ffffff",
+        "bg_aprobado": "#327900",
+        "fg_pie_figura": "#5C6376",
+        "bg_titulo_tabla": "#F4D9DD",
+        "fg_titulo_tabla": "#40141B",
+        "bordes_titulo_tabla": "#C43A4E",
+        "bordes_tabla": "#C43A4E",
+        "fg_botones": "#9B1B30",
+        "bg_botones": "#F4D9DD",
+        "bordes_botones": "#9B1B30",
+        "fg_pie_pagina": "#ffffff",
+        "bg_gradiente": "linear-gradient(45deg, #64101D, #C43A4E, #9B1B30)"
+    },
+    "texto_informe": {
+        "segunda_seccion": "Descripción del requerimiento",
+        "tercera_seccion": "Resumen de la ejecución de pruebas",
+        "cuarta_seccion": "Incidentes",
+        "sin_incidentes": "No se reportan incidentes para este requerimiento",
+        "columnas_tabla": [
+            "TC",
+            "Descripción",
+            "Asignado",
+            "Estado"
+        ],
+        "quinta_seccion": "Consideraciones generales",
+        "sexta_seccion": "Personas involucradas",
+        "subtitulo1_sexta_seccion": "Responsables",
+        "subtitulo2_sexta_seccion": "Solicitantes",
+        "septima_seccion": "Planificación y evidencia",
+        "primer_boton": "Planificación",
+        "segundo_boton": "Evidencias",
+        "pie_pagina": "Informe de calidad del requerimiento"
+    }
+}
