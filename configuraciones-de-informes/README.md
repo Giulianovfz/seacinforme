@@ -25,43 +25,31 @@ En la tabla, `x` indica que el campo admite ese formato y `-` que no:
   una función CSS `linear-gradient(...)`.
 - Campos con `x` en HEX y `-` en linear-gradient: admiten únicamente color HEX.
 
-<table>
-  <thead>
-    <tr>
-      <th rowspan="2">Colores</th>
-      <th colspan="2">Valores de color</th>
-    </tr>
-    <tr>
-      <th>HEX</th>
-      <th>linear-gradient</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td><code>bg_titulo_div</code></td><td>x</td><td>x</td></tr>
-    <tr><td><code>bg_progreso</code></td><td>x</td><td>x</td></tr>
-    <tr><td><code>bg_rechazado</code></td><td>x</td><td>x</td></tr>
-    <tr><td><code>bg_aprobado</code></td><td>x</td><td>x</td></tr>
-    <tr><td><code>bg_titulo_tabla</code></td><td>x</td><td>x</td></tr>
-    <tr><td><code>bg_botones</code></td><td>x</td><td>x</td></tr>
-    <tr><td><code>bg_gradiente</code></td><td>x</td><td>x</td></tr>
-    <tr><td><code>bg_informe</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>fg_titulo_div</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>bg_div_seccion</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>fg_subtitulo_div</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>fg_vineta</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>fg_texto</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>fg_progreso</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>fg_rechazado</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>fg_aprobado</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>fg_pie_figura</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>fg_titulo_tabla</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>bordes_titulo_tabla</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>bordes_tabla</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>fg_botones</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>bordes_botones</code></td><td>x</td><td>-</td></tr>
-    <tr><td><code>fg_pie_pagina</code></td><td>x</td><td>-</td></tr>
-  </tbody>
-</table>
+| Campo | HEX | linear-gradient |
+| --- | :---: | :---: |
+| `bg_titulo_div` | x | x |
+| `bg_progreso` | x | x |
+| `bg_rechazado` | x | x |
+| `bg_aprobado` | x | x |
+| `bg_titulo_tabla` | x | x |
+| `bg_botones` | x | x |
+| `bg_gradiente` | x | x |
+| `bg_informe` | x | - |
+| `fg_titulo_div` | x | - |
+| `bg_div_seccion` | x | - |
+| `fg_subtitulo_div` | x | - |
+| `fg_vineta` | x | - |
+| `fg_texto` | x | - |
+| `fg_progreso` | x | - |
+| `fg_rechazado` | x | - |
+| `fg_aprobado` | x | - |
+| `fg_pie_figura` | x | - |
+| `fg_titulo_tabla` | x | - |
+| `bordes_titulo_tabla` | x | - |
+| `bordes_tabla` | x | - |
+| `fg_botones` | x | - |
+| `bordes_botones` | x | - |
+| `fg_pie_pagina` | x | - |
 
 Ejemplo de `linear-gradient`:
 
