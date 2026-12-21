@@ -19,37 +19,37 @@ Colección de configuraciones de colores y textos para los informes de Seacinfor
 En cada configuración, `colores_informe` define los colores del informe y
 `texto_informe` los textos de secciones, botones, columnas y pie de página.
 
-En la tabla, `x` indica que el campo admite ese formato y `-` que no:
+En la tabla, `✅` indica que el campo admite ese formato y `❌` que no:
 
-- Campos con `x` en HEX y en linear-gradient: admiten color HEX (`#RRGGBB`) o
+- Campos con `✅` en HEX y en linear-gradient: admiten color HEX (`#RRGGBB`) o
   una función CSS `linear-gradient(...)`.
-- Campos con `x` en HEX y `-` en linear-gradient: admiten únicamente color HEX.
+- Campos con `✅` en HEX y `❌` en linear-gradient: admiten únicamente color HEX.
 
 | Campo | HEX | linear-gradient |
 | --- | :---: | :---: |
-| `bg_titulo_div` | x | x |
-| `bg_progreso` | x | x |
-| `bg_rechazado` | x | x |
-| `bg_aprobado` | x | x |
-| `bg_titulo_tabla` | x | x |
-| `bg_botones` | x | x |
-| `bg_gradiente` | x | x |
-| `bg_informe` | x | - |
-| `fg_titulo_div` | x | - |
-| `bg_div_seccion` | x | - |
-| `fg_subtitulo_div` | x | - |
-| `fg_vineta` | x | - |
-| `fg_texto` | x | - |
-| `fg_progreso` | x | - |
-| `fg_rechazado` | x | - |
-| `fg_aprobado` | x | - |
-| `fg_pie_figura` | x | - |
-| `fg_titulo_tabla` | x | - |
-| `bordes_titulo_tabla` | x | - |
-| `bordes_tabla` | x | - |
-| `fg_botones` | x | - |
-| `bordes_botones` | x | - |
-| `fg_pie_pagina` | x | - |
+| `bg_titulo_div` | ✅ | ✅ |
+| `bg_progreso` | ✅ | ✅ |
+| `bg_rechazado` | ✅ | ✅ |
+| `bg_aprobado` | ✅ | ✅ |
+| `bg_titulo_tabla` | ✅ | ✅ |
+| `bg_botones` | ✅ | ✅ |
+| `bg_gradiente` | ✅ | ✅ |
+| `bg_informe` | ✅ | ❌ |
+| `fg_titulo_div` | ✅ | ❌ |
+| `bg_div_seccion` | ✅ | ❌ |
+| `fg_subtitulo_div` | ✅ | ❌ |
+| `fg_vineta` | ✅ | ❌ |
+| `fg_texto` | ✅ | ❌ |
+| `fg_progreso` | ✅ | ❌ |
+| `fg_rechazado` | ✅ | ❌ |
+| `fg_aprobado` | ✅ | ❌ |
+| `fg_pie_figura` | ✅ | ❌ |
+| `fg_titulo_tabla` | ✅ | ❌ |
+| `bordes_titulo_tabla` | ✅ | ❌ |
+| `bordes_tabla` | ✅ | ❌ |
+| `fg_botones` | ✅ | ❌ |
+| `bordes_botones` | ✅ | ❌ |
+| `fg_pie_pagina` | ✅ | ❌ |
 
 Ejemplo de `linear-gradient`:
 
